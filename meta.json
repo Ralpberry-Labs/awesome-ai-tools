@@ -1,0 +1,5 @@
+{
+  "description": "Awesome AI tools for developers: a curated, link-checked list by category. Coding assistants and agents, LLM APIs, local LLM runners, agent frameworks, MCP, vector databases, RAG, evals, guardrails, fine-tuning, speech, image and browser tools.",
+  "topics": ["awesome", "awesome-list", "awesome-ai-tools", "ai-tools", "developer-tools", "llm", "ai-agents", "mcp", "rag", "local-llm", "vector-database", "ai-coding", "machine-learning", "generative-ai"],
+  "pages": true
+}

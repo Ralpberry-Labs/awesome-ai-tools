@@ -1,0 +1,6 @@
+title: "Awesome AI Tools for Developers: A Curated List by Category"
+description: "Awesome AI tools for developers: a curated, link-checked list by category. Coding assistants and agents, LLM APIs, local LLM runners, agent frameworks, MCP, vector databases, RAG, evals, guardrails, fine-tuning, speech, image and browser tools."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
