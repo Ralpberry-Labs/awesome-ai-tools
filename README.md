@@ -241,6 +241,7 @@ Legend: license in parentheses for open-source projects, for example (MIT). "Cus
 - [RAGFlow](https://github.com/infiniflow/ragflow) - RAG engine with deep document understanding (Apache-2.0).
 - [GraphRAG](https://github.com/microsoft/graphrag) - Knowledge-graph-based retrieval for questions across a corpus (MIT).
 - [Mem0](https://github.com/mem0ai/mem0) - Memory layer for AI agents and assistants (Apache-2.0).
+- [Alter Ego](https://cloudalterego.cafeboon.com) - Shared memory in your own cloud storage for Claude, ChatGPT, Gemini and any AI chat with MCP, logging every question automatically with no setup in your account (Proprietary).
 - [LlamaParse](https://www.llamaindex.ai/llamaparse) - Hosted document parsing for RAG by LlamaIndex.
 
 ## Document parsing and web data
