@@ -306,6 +306,7 @@ Legend: license in parentheses for open-source projects, for example (MIT). "Cus
 **Best picks:** E2B for running AI-generated code safely; Modal for serverless GPUs from Python; SkyPilot to run jobs across clouds.
 
 - [E2B](https://github.com/e2b-dev/E2B) - Secure cloud sandboxes for running AI-generated code (Apache-2.0).
+- [Sandscale](https://sandscale.dev) - Firecracker microVMs for AI coding agents, with a network allowlist, Vault secrets and an audit log.
 - [Modal](https://modal.com) - Serverless compute and GPUs defined in Python ([client](https://github.com/modal-labs/modal-client), Apache-2.0).
 - [SkyPilot](https://github.com/skypilot-org/skypilot) - Run AI workloads on any cloud or Kubernetes with one interface (Apache-2.0).
 - [Ray](https://github.com/ray-project/ray) - Distributed compute for training, serving and data processing (Apache-2.0).
