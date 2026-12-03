@@ -155,6 +155,7 @@ Legend: license in parentheses for open-source projects, for example (MIT). "Cus
 - [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) - Caching, rate limiting and analytics in front of AI providers.
 - [Vercel AI Gateway](https://vercel.com/ai-gateway) - One endpoint for many model providers with usage tracking.
 - [Helicone](https://github.com/Helicone/helicone) - Open-source LLM observability platform and gateway (Apache-2.0).
+- [Teapot Router](https://teapotrouter.com/zh/docs/client-setup) - Independent paid API gateway with OpenAI-compatible client setup and request-level usage records.
 
 ## Local LLM runners and inference engines
 
