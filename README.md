@@ -101,6 +101,7 @@ Legend: license in parentheses for open-source projects, for example (MIT). "Cus
 - [Jules](https://jules.google) - Google's asynchronous coding agent that works on GitHub repositories.
 - [Devin](https://devin.ai) - Autonomous software engineering agent by Cognition.
 - [OpenHands](https://github.com/OpenHands/OpenHands) - Open platform for AI software development agents with CLI, GUI, cloud and SDK (MIT).
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Local-first desktop AI workspace whose ProductDeveloper works from repository context and returns code changes with verification results (MIT).
 - [SWE-agent](https://github.com/SWE-agent/SWE-agent) - Research agent that resolves GitHub issues, from the SWE-bench authors (MIT).
 
 ## AI code review
