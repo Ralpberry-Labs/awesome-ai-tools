@@ -102,6 +102,7 @@ Legend: license in parentheses for open-source projects, for example (MIT). "Cus
 - [Devin](https://devin.ai) - Autonomous software engineering agent by Cognition.
 - [OpenHands](https://github.com/OpenHands/OpenHands) - Open platform for AI software development agents with CLI, GUI, cloud and SDK (MIT).
 - [SWE-agent](https://github.com/SWE-agent/SWE-agent) - Research agent that resolves GitHub issues, from the SWE-bench authors (MIT).
+- [ProPR](https://propr.dev/) - Runs coding agents against GitHub issues in parallel, isolates each task in a Docker container and Git worktree, and opens pull requests for review (Apache-2.0).
 
 ## AI code review
 
