@@ -217,6 +217,7 @@ Legend: license in parentheses for open-source projects, for example (MIT). "Cus
 - [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) - Build MCP servers and clients in TypeScript.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - Issues, pull requests, code search and Actions as MCP tools (MIT).
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Browser automation through accessibility snapshots (Apache-2.0).
+- [Lead Scorer MCP](https://lead-scorer.com/docs/mcp) - Hosted OAuth MCP server for working with a shared CRM, prospect qualification, market monitoring, and sales opportunities from an AI agent.
 
 ## Vector databases and search
 
