@@ -337,6 +337,7 @@ Legend: license in parentheses for open-source projects, for example (MIT). "Cus
 - [Stable Diffusion web UI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) - Classic form-based UI for Stable Diffusion models (AGPL-3.0).
 - [Black Forest Labs](https://bfl.ai) - Creators of the FLUX image models, with an API.
 - [Stability AI](https://stability.ai) - Stable Diffusion family models and API.
+- [Vidmoat API](https://developer.vidmoat.com/developer) - Hosted video editing API and MCP server on a real editor: create projects, edit a multi-track timeline, add captions and render MP4s; free test keys.
 
 ## Browser automation and agents
 
