@@ -143,6 +143,7 @@ Legend: license in parentheses for open-source projects, for example (MIT). "Cus
 **Best picks:** OpenRouter to try many models with one key; LiteLLM (self-hosted) or a managed gateway to add routing, fallbacks, budgets and logging in production.
 
 - [OpenRouter](https://openrouter.ai) - One API and key for hundreds of models across providers.
+- [MixAI](https://imixai.xyz) - Provides a hosted API for language and image models from multiple providers (proprietary).
 - [Groq](https://groq.com) - Very fast inference for open models on custom hardware.
 - [Cerebras](https://www.cerebras.ai) - High-speed inference on wafer-scale hardware.
 - [Together AI](https://www.together.ai) - Hosted inference and fine-tuning for open models.
