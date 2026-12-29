@@ -137,6 +137,7 @@ Legend: license in parentheses for open-source projects, for example (MIT). "Cus
 - [Amazon Bedrock](https://aws.amazon.com/bedrock/) - Many foundation models behind one AWS API with AWS security controls.
 - [Azure AI Foundry](https://ai.azure.com) - Microsoft's platform for OpenAI and other models on Azure.
 - [Vertex AI](https://cloud.google.com/vertex-ai) - Google Cloud's platform for Gemini and partner models.
+   - [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up, and API at https://sebaioffical.lovable.app/api/sebaiapi; free S1 Mini/S1/S1 Pro/S2/Coder/S3 and premium S4/S4.1 models with tools and reasoning.
 
 ## Inference platforms and gateways
 
