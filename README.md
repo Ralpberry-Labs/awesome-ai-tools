@@ -275,6 +275,7 @@ Legend: license in parentheses for open-source projects, for example (MIT). "Cus
 - [DeepEval](https://github.com/confident-ai/deepeval) - Unit-test-style evaluation framework for LLM apps (Apache-2.0).
 - [Ragas](https://github.com/vibrantlabsai/ragas) - Evaluation metrics and test data generation for RAG and agents (Apache-2.0).
 - [OpenAI Evals](https://github.com/openai/evals) - Framework and registry for evaluating models (see repo for license).
+- [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compare corresponding steps in two n8n agent missions and inspect the change in reported token usage (MIT).
 
 ## Guardrails, safety and red teaming
 
